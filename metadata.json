@@ -1,0 +1,6 @@
+{
+  "name": "Ludo",
+  "description": "A refined, production-ready Ludo game featuring smart local AI bots, customizable game setups, real-time board visualizations, and match statistics powered by Room Database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
